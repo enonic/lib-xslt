@@ -45,7 +45,7 @@ artifacts {
 
 repositories {
     mavenCentral()
-    xp.enonicRepo('dev')
+    xp.enonicRepo()
 }
 
 // Assemble the @enonic-types/lib-xslt npm package (published on release by the CI npmPublish step).
